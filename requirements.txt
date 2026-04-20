@@ -1,0 +1,7 @@
+langchain
+langgraph
+chromadb
+faiss-cpu
+sentence-transformers
+openai
+python-dotenv
